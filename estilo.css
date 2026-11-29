@@ -1,0 +1,116 @@
+/* =========================================================
+   estilo.css — Modelo 3: Viagem
+   Todo o visual do site está aqui.
+   Para mudar as cores, procure os comentários TROQUE A COR
+   e troque o código que começa com #.
+   ========================================================= */
+
+/* 1. A PÁGINA */
+body {
+  background-color: #ECFEFF;   /* TROQUE A COR: fundo da página */
+  color: #083344;              /* TROQUE A COR: cor das letras */
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* 2. O MENU */
+.menu {
+  background-color: #0E7490;   /* TROQUE A COR: fundo do menu */
+  padding: 16px;
+  text-align: right;           /* menu alinhado à direita */
+}
+
+.menu a {
+  color: #FFFFFF;              /* TROQUE A COR: letras do menu */
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 16px;
+}
+
+/* 3. A CAPA (foto grande e título) */
+.capa {
+  text-align: center;
+  padding-bottom: 24px;
+}
+
+.capa-foto {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;           /* corta a foto sem deformar */
+}
+
+h1 {
+  color: #0E7490;              /* TROQUE A COR: título principal */
+  font-size: 52px;
+  margin: 24px 0 8px;
+}
+
+.subtitulo {
+  color: #C2410C;              /* TROQUE A COR: frase embaixo do título */
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* 4. AS SEÇÕES */
+.secao {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 16px 32px;
+}
+
+h2 {
+  color: #0E7490;              /* TROQUE A COR: títulos das seções */
+  font-size: 30px;
+}
+
+/* 5. OS CARTÕES (Lugares para conhecer) */
+.cartoes {
+  display: flex;               /* cartões lado a lado */
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.cartao {
+  background-color: #FFFFFF;   /* TROQUE A COR: fundo dos cartões */
+  border-radius: 20px;
+  padding: 16px;
+  flex: 1;
+  min-width: 240px;
+  box-shadow: 0 8px 24px rgba(8, 51, 68, 0.12);
+}
+
+.cartao img {
+  width: 100%;
+  border-radius: 14px;
+}
+
+.cartao h3 {
+  color: #C2410C;              /* TROQUE A COR: título dos cartões */
+  margin-bottom: 4px;
+}
+
+/* 6. VÍDEO E MAPA (vale para qualquer iframe da página) */
+iframe {
+  width: 100%;
+  height: 400px;
+  border: 0;
+  border-radius: 20px;
+}
+
+.espaco-iframe {
+  border: 3px dashed #0E7490;  /* TROQUE A COR: borda do espaço */
+  color: #0E7490;
+  border-radius: 20px;
+  padding: 70px 20px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* 7. O RODAPÉ */
+.rodape {
+  background-color: #083344;   /* TROQUE A COR: fundo do rodapé */
+  color: #A5F3FC;              /* TROQUE A COR: letras do rodapé */
+  text-align: center;
+  padding: 24px;
+  margin-top: 32px;
+}

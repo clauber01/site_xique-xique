@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viagem: Xique-Xique</title>
+  <!-- Esta linha liga a página ao arquivo de estilo (o visual do site) -->
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <!-- 1. MENU -->
+  <div class="menu">
+    <a href="#lugares">Lugares</a>
+    <a href="#video">Vídeo</a>
+    <a href="#mapa">Como chegar</a>
+  </div>
+
+  <!-- 2. CAPA: foto grande e título -->
+  <div class="capa">
+    <!-- TROQUE A FOTO: coloque a sua na pasta imagens com o nome capa.jpg -->
+    <img src="imagens/xique.png" alt="Praia de Ubatuba" class="capa-foto">
+    <h1>Xique-Xique, BA</h1>
+    <p class="subtitulo">importante município brasileiro localizado no estado da Bahia, na região Nordeste</p>
+  </div>
+
+  <!-- 3. POR QUE IR -->
+  <div class="secao">
+    <h2>Por que ir?</h2>
+    <p>cidade no interior da Bahia que ficou famosa nacionalmente como meme — vale a pena se você busca o turismo autêntico de rio, cultura sertaneja e tranquilidade.</p>
+  </div>
+
+  <!-- 4. LUGARES PARA CONHECER (três cartões com foto) -->
+  <div class="secao" id="lugares">
+    <h2>Lugares para conhecer</h2>
+    <div class="cartoes">
+
+      <div class="cartao">
+        <img src="imagens/lugar-1.jpg" alt="Praias">
+        <h3>Orla do Rio São Francisco</h3>
+        <p> Local ideal para caminhadas, apreciar o pôr do sol e aproveitar quiosques, áreas de lazer e o calçadão frequentado pelas famílias locais..</p>
+      </div>
+
+      <div class="cartao">
+        <img src="imagens/lugar-2.jpg" alt="Trilhas">
+        <h3>Ponta das Pedras e Parque Aquático:</h3>
+        <p>conta com espaço de lazer aquático e acesso à natureza .</p>
+      </div>
+
+      <div class="cartao">
+        <img src="imagens/lugar-3.jpg" alt="Mergulho">
+        <h3>Mercado Municipal</h3>
+        <p> Excelente para conhecer a cultura local, provar temperos, frutas e comidas típicas, além de interagir com os moradores.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 5. VÍDEO DO YOUTUBE -->
+  <div class="secao" id="video">
+    <h2>de uma olhada no destino</h2>
+    <!-- COLE AQUI O IFRAME DO SEU VÍDEO DO YOUTUBE
+         (YouTube > Compartilhar > Incorporar > Copiar)
+         Depois apague a linha <p class="espaco-iframe"> logo abaixo. -->
+    <p class="espaco-iframe">&#9654; <iframe src="https://www.google.com/maps/embed?pb=!4v1793924218010!6m8!1m7!1szXGSGhH3imiVQrb7iYxphQ!2m2!1d-10.82358609471647!2d-42.72461921293745!3f158.87451835448206!4f-29.419893440369222!5f0.7820865974627469" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></p>
+  </div>
+
+  <!-- 6. MAPA DO GOOGLE MAPS -->
+  <div class="secao" id="mapa">
+    <h2>Como chegar</h2>
+    <!-- COLE AQUI O IFRAME DO MAPA
+         (Google Maps > Compartilhar > Incorporar um mapa > Copiar HTML)
+         Depois apague a linha <p class="espaco-iframe"> logo abaixo. -->
+    <p class="espaco-iframe"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15675.212121871255!2d-42.72318715!3d-10.826380499999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x765921521a3a289%3A0xd0bc236aee3dda01!2sXique-Xique%2C%20BA%2C%2047400-000!5e0!3m2!1spt-BR!2sbr!4v1793924160748!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></p>
+  </div>
+
+  <!-- 7. RODAPÉ -->
+  <div class="rodape">
+    <p>Feito por Clauber Feliciano &middot; Aula 06 de Front-End</p>
+  </div>
+
+</body>
+</html>
