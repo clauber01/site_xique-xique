@@ -60,17 +60,9 @@ xique-xique/
 
 ## 💻 Como Executar
 
-1. Baixe ou clone este repositório.
+1. link do site.
 
-```bash
-git clone https://github.com/seu-usuario/xique-xique.git
-```
-
-2. Abra o arquivo:
-
-```text
-index.html
-```
+ https://clauber01.github.io/site_xique-xique/
 
 em seu navegador.
 
